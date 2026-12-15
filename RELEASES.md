@@ -47,3 +47,11 @@ Based on:
 - Speakeasy CLI 1.698.0 (2.801.0) https://github.com/speakeasy-api/speakeasy
 ### Generated
 - [typescript v0.1.0] .
+
+## 2026-12-15 18:12:03
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.4 (2.973.3) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v0.2.0] .
